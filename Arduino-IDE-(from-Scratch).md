@@ -1,10 +1,13 @@
 This guide will assist setup of the Arduino IDE for the MWR.
 
+<br>
 
 > Install the Arduino IDE
 1. Download and install the lastest Arduino IDE
 
     https://www.arduino.cc/en/software
+
+<br>
 
 > Setup for ESP32
 1. Open Arduino IDE and select **File** > **Preferences**
@@ -16,7 +19,10 @@ This guide will assist setup of the Arduino IDE for the MWR.
 4. Search for _esp32_ and install **esp32 by Espressif Systems**
 5. Once installed close the Arduino IDE and relaunch it
 
+<br>
+
 > Install the SPIFFS Uploader tool
+
 1. Download **ESP32FS-1.0.zip**
 
    https://github.com/me-no-dev/arduino-esp32fs-plugin/releases/
@@ -30,6 +36,8 @@ This guide will assist setup of the Arduino IDE for the MWR.
 
 6. Restart the Arduino IDE
 
+<br>
+
 > Install ESPAsyncWebServer module
 1. Download ESPAsyncWebServer (Select **Code** then **Download as Zip**)
 
@@ -38,6 +46,8 @@ This guide will assist setup of the Arduino IDE for the MWR.
 2. In Arduino IDE, go to **Sketch** > **Include Libary** > **Add .zip Libary**
 3. Select the ZIP file downloaded
 
+<br>
+
 > Install ESP32-AudioI2S
 1. Download ESP32-AudioI2S
 
@@ -45,6 +55,8 @@ This guide will assist setup of the Arduino IDE for the MWR.
 
 2. In Arduino IDE, go to **Sketch** > **Include Libary** > **Add .zip Libary**
 3. Select the ZIP file downloaded
+
+<br>
 
 > Download The MWR code
 1. Download or Clone this repository
