@@ -11,7 +11,7 @@ This guide will assist setup of the Arduino IDE for the MWR.
 
 > Setup for ESP32
 1. Open Arduino IDE and select **File** > **Preferences**
-2. Enter the following into the **Additional Boards Manager URL**
+2. Enter the following into the **Additional Boards Manager URL** field
 
 ```https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json```
 
