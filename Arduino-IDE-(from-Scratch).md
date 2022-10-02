@@ -48,6 +48,16 @@ This guide will assist setup of the Arduino IDE for the MWR.
 
 <br>
 
+> Install AsyncTCP
+1. Download AsyncTCP (Select **Code** then **Download as Zip**)
+
+https://github.com/me-no-dev/AsyncTCP
+
+2. In Arduino IDE, go to **Sketch** > **Include Libary** > **Add .zip Libary**
+3. Select the ZIP file downloaded
+
+<br>
+
 > Install ESP32-AudioI2S
 1. Download ESP32-AudioI2S
 
